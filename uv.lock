@@ -834,7 +834,7 @@ wheels = [
 
 [[package]]
 name = "mdlint"
-version = "0.3.0"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ignore-python" },
@@ -843,9 +843,9 @@ dependencies = [
     { name = "rich" },
     { name = "rich-click" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3e/8a/ecbbdba71b390e2289619dfff8286ece8a558f7df87d8f9915901affe3e3/mdlint-0.3.0.tar.gz", hash = "sha256:a77e73f5a5e286193fd49c1c536d196a30d4313f07090f0c1e63224c9145c05b", size = 81607, upload-time = "2026-08-07T19:12:08.593Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/a0/56d7f29c64b8051b82879f3d6672a56752e6b9cb184546d2ef60dfac86b5/mdlint-0.4.0.tar.gz", hash = "sha256:fecd3048014259ab1e4f80159d8ba720c709a75a8cfe6054e07a1e22ca021c59", size = 111445, upload-time = "2026-11-09T01:34:04.139Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b8/df/1130d3d89b41bf86baed898514f0bf023d20e63c135a16f2aa2c663cc21f/mdlint-0.3.0-py3-none-any.whl", hash = "sha256:c1ffaa5f332568a56da409bb04555e7d8ecb8bea221b14686f17ad7d3f6943b1", size = 127241, upload-time = "2026-08-07T19:12:06.901Z" },
+    { url = "https://files.pythonhosted.org/packages/76/f1/dcb67fddf60dd0401b1af1165991c8644189e03ee5f194de2c33e143ddd9/mdlint-0.4.0-py3-none-any.whl", hash = "sha256:8e60792a0bb4b691a2d3dd1755f762f9984c481c4ae96f8593655c04e8c5c3b9", size = 155216, upload-time = "2026-11-09T01:34:02.65Z" },
 ]
 
 [[package]]
