@@ -821,31 +821,18 @@ wheels = [
 ]
 
 [[package]]
-name = "mdit-py-plugins"
-version = "0.6.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "markdown-it-py" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/59/fc/f8d0863f8862f25602c0404d75568e89fb6b4109804645e5cdfb1be5cf56/mdit_py_plugins-0.6.1.tar.gz", hash = "sha256:a2bca0f039f39dbd35fb74ae1b5f998608c437463371f0ff7f49a19a17a114d0", size = 56114, upload-time = "2026-05-13T09:03:38.91Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/69/6da5581c6a7fede7dc261bf4e67d6adca4196f176b43288b55b3db395b6e/mdit_py_plugins-0.6.1-py3-none-any.whl", hash = "sha256:214c82fb2ac524472ab6a5bcab1de80f73b50443e187f401bfd77efbc7c6481d", size = 66663, upload-time = "2026-05-13T09:03:37.76Z" },
-]
-
-[[package]]
 name = "mdlint"
-version = "0.4.0"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ignore-python" },
     { name = "markdown-it-py" },
-    { name = "mdit-py-plugins" },
     { name = "rich" },
     { name = "rich-click" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e3/a0/56d7f29c64b8051b82879f3d6672a56752e6b9cb184546d2ef60dfac86b5/mdlint-0.4.0.tar.gz", hash = "sha256:fecd3048014259ab1e4f80159d8ba720c709a75a8cfe6054e07a1e22ca021c59", size = 111445, upload-time = "2026-11-09T01:34:04.139Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/b6/ff49305e0186a71e3e14fbdf1a5c48c4f1df667628740b12b7561cbb6545/mdlint-0.6.0.tar.gz", hash = "sha256:6798e20e413661317b2c6e3a7e23cdb478ea636b77d83cb98d854bff7bcdfaf7", size = 133654, upload-time = "2026-12-23T19:24:40.224Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/76/f1/dcb67fddf60dd0401b1af1165991c8644189e03ee5f194de2c33e143ddd9/mdlint-0.4.0-py3-none-any.whl", hash = "sha256:8e60792a0bb4b691a2d3dd1755f762f9984c481c4ae96f8593655c04e8c5c3b9", size = 155216, upload-time = "2026-11-09T01:34:02.65Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/a9/b13d18e9a3ec811083ed362b7af80a4a6bcfe41ce5d9500879f1c55f622e/mdlint-0.6.0-py3-none-any.whl", hash = "sha256:6cffbc124edd700ee02fd9674c96556a5e4faa6cd52d6b9731e5afa7f75742a8", size = 178941, upload-time = "2026-12-23T19:24:39.044Z" },
 ]
 
 [[package]]
